@@ -77,3 +77,11 @@ copy in `acode-12.92/kernel-12.92/` is left as released.
   entries.
 - The A-code to C translator (`acode-12.92/acdc-12.49`): the C sources come
   ready-made in the release.
+
+## Windows ARM64
+
+- v2.33-av.2 adds a native Windows ARM64 build (aarch64-pc-windows-gnu),
+  cross-built like the x64 one, with llvm-mingw 20261202 (pinned by
+  sha256) in place of apt's MinGW-w64; no source change.
+- macOS archives in v2.33-av.2 are carried over unchanged from v2.33-av.1 (Mac
+  runners oversubscribed; no Mac-side change).
